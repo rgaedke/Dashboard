@@ -1,0 +1,108 @@
+/* Este CSS é carregado automaticamente pelo Dash */
+
+html, body {
+    /* Força a remoção de margens e preenchimentos padrões do navegador */
+    margin: 0 !important;
+    padding: 0 !important;
+    
+    /* Garante que 100vh seja a altura total da tela */
+    height: 100vh !important;
+    
+    /* Remove a barra de rolagem, se ela existir */
+    overflow: hidden !important; 
+    
+    /* Inclui padding e border no cálculo da largura/altura */
+    box-sizing: border-box; 
+}
+
+/* Garante que o container principal tenha 100% da altura e overflow visível, se o contêiner superior for 100vh */
+#_dash-app-content {
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+/* ================================================= */
+/* REGRAS PARA CORRIGIR E AJUSTAR TAMANHO E COR DO DATE PICKER (V34) */
+/* (Aumento de especificidade para forçar as cores azuis) */
+/* ================================================= */
+
+/* --- Ajustes de Tamanho e Fonte --- */
+
+/* Força a largura, altura e tamanho da fonte dos campos de entrada de data */
+.dash-date-picker-range .DateInput {
+    /* Altura reduzida para 32px */
+    height: 32px !important; 
+    /* Largura aumentada de 100px para 110px para preencher os 250px totais (110+110+~30 (separador) = 250) */
+    width: 110px !important; 
+    /* FONTE REDUZIDA PARA 10PX */
+    font-size: 10px !important; 
+}
+
+/* Garante que os inputs de data inicial e final fiquem lado a lado */
+.dash-date-picker-range .DateRangePickerInput {
+    display: flex !important;
+}
+
+/* Ajusta o espaçamento do rótulo "até" e alinha verticalmente */
+.dash-date-picker-range .DateRangePickerInput_arrow {
+    padding: 0 4px;
+    line-height: 32px; 
+}
+
+/* Força o alinhamento vertical dos elementos dentro do DatePickerRange */
+.dash-date-picker-range {
+    display: flex;
+    align-items: center;
+}
+
+/* Reduz a altura da própria caixa de texto do input para alinhar */
+.dash-date-picker-range .DateInput_input {
+    height: 30px !important; /* Ajuste fino dentro do input */
+    line-height: 30px !important;
+    padding-left: 5px; /* Ajuste de padding para compensar a fonte menor */
+}
+
+/* --- Ajustes de Cores do Calendário (Aumento de Especificidade) --- */
+/* (As cores abaixo usam a paleta azul: #1F77B4 (escuro), #6BAED6 (claro), #E6F0F8 (fundo)) */
+
+/* Cor do dia selecionado (Início ou Fim do intervalo) - Azul Escuro */
+.dash-date-picker-range .CalendarDay--selected,
+.dash-date-picker-range .CalendarDay--selected:active,
+.dash-date-picker-range .CalendarDay--selected:hover,
+.dash-date-picker-range .CalendarDay--selected-start,
+.dash-date-picker-range .CalendarDay--selected-end {
+    background: #1F77B4 !important; 
+    border: 1px solid #1F77B4 !important; 
+    color: white !important;
+}
+
+/* Cor do dia no intervalo entre o início e o fim (O tom verde que precisava ser mudado) - Azul Claro/Fundo */
+.dash-date-picker-range .CalendarDay--selected-span {
+    background: #E6F0F8 !important; /* Fundo mais claro */
+    border: 1px solid #6BAED6 !important; /* Borda mais clara */
+    color: #333 !important;
+}
+
+/* Cor do hover no dia do intervalo */
+.dash-date-picker-range .CalendarDay--hovered-span,
+.dash-date-picker-range .CalendarDay--selected-span:active,
+.dash-date-picker-range .CalendarDay--selected-span:hover {
+    background: #B3D9F7 !important; /* Um azul um pouco mais escuro para o hover no span */
+    border: 1px solid #6BAED6 !important;
+    color: #333 !important;
+}
+
+/* Cor do hover em um dia não selecionado */
+.dash-date-picker-range .CalendarDay:hover {
+    background: #6BAED6 !important; 
+    color: white !important;
+    border: 1px solid #6BAED6 !important;
+}
+
+/* Cor do dia atual no calendário (Substituindo o verde padrão) */
+.dash-date-picker-range .CalendarDay--today {
+    color: #1F77B4 !important; 
+    font-weight: bold !important;
+}
+

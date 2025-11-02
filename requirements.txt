@@ -1,0 +1,9 @@
+gunicorn
+pandas
+plotly
+dash
+geopandas
+fiona
+pyproj
+shapely
+openpyxl
